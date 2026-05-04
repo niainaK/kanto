@@ -1,0 +1,21 @@
+.d-flex{
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: flex-end; /*axe principale=x*/
+    gap: 20px;
+    height: 100px;
+}
+
+.boite{
+    position: relative; 
+    /* manaraka flut normale */
+    position: absolute;
+    /* tsy manaraka flue normale */
+    position: static;
+    /* =pas de mouvement */
+    position: fixed;
+    /* miraikotra dady ts manaraka flue */
+    position: sticky;
+    /* manaraka flue  */
+    margin-left: 30px;
+}

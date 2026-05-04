@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.wrapper {
+    max-width: 1200px;
+    width: 100%;
+    margin: auto;
+
+
+}
+
+:root {
+    --couleur-texte-secondaire: #00f368;
+    --couleur-texte-principal: #ffffff;
+    --taille-police-titre: 16px;
+    --taille-police-texte: 14px;
+}
+
+body {
+    background-color: #1c1b1b;
+    color: var(--couleur-texte-principal);
+
+}
+.menu{
+    background-color: #252323;
+}
+
+.navbar-nav{
+    display: flex;
+    justify-content: flex-end;
+}
+
+.nav-link {
+    color: var(--couleur-texte-principal);
+    text-decoration: none;
+    font-size: var(--taille-police-texte);
+}
+
+span {
+    color: var(--couleur-texte-secondaire);
+    font-size: 30px;
+}
+
+button:not(.navbar-toggler) {
+    background-color: var(--couleur-texte-secondaire);
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    width: 150px;
+}
+
+/* Style du bouton toggler personnalisé */
+.toggler-icon {
+    display: inline-block;
+    width: 30px;
+    height: 3px;
+    background-color: white;
+    position: relative;
+    transition: background-color 0.3s;
+}
+
+.toggler-icon::before,
+.toggler-icon::after {
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 3px;
+    background-color: white;
+    left: 0;
+    transition: transform 0.3s;
+}
+
+.toggler-icon::before {
+    top: -10px;
+}
+
+.toggler-icon::after {
+    top: 10px;
+}
+
+.navbar-toggler {
+    background: transparent !important;
+    border: none !important;
+    padding: 5px !important;
+    cursor: pointer;
+    position: relative !important;
+    z-index: 9999 !important;
+    width: 40px !important;
+    height: 40px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* Style navbar mobile */
+header {
+    position: relative;
+}
+
+header nav .container-fluid {
+    position: relative;
+}
+
+#navtoggler {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #121212;
+    padding: 20px;
+    z-index: 9998;
+    text-align: left;
+    width: 100%;
+}
+
+#navtoggler.show {
+    display: block;
+}
+
+#navtoggler .navbar-nav {
+    align-items: flex-start;
+}
+
+body header nav .navbar-toggler {
+    display: block;
+    margin-left: auto;
+}
+
+body header nav .navbar-brand {
+    order: -1;
+}
+
+@media (min-width: 992px) {
+    #navtoggler {
+        display: block !important;
+        position: static;
+        background: transparent;
+        padding: 0;
+        text-align: left;
+    }
+
+    #navtoggler.show {
+        display: block !important;
+    }
+
+    #navtoggler .navbar-nav {
+        align-items: flex-start;
+    }
+
+    body header nav .navbar-toggler {
+        display: none !important;
+    }
+}
+
+.image__img {
+    width: 550px;
+    position: absolute
+}
+
+.image__kanto {
+    position: relative;
+    width: 500px;
+    /* padding-left: 200px; */
+
+}
+
+.row {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+
+/* main */
+.img {
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    transition: 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.img:hover {
+    transform: translateY(-10px);
+    background: #565656;
+}
+
+.card-title {
+    color: var(--couleur-texte-secondaire);
+
+}
+
+.bg-none {
+    background-color: var(--couleur-texte-secondaire);
+}
+
+
+.fb{
+    color: #ffffff;
+    text-decoration: none;
+}
+.map{
+    width: 400px;
+
+}
+.profile-img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+.info {
+    color: var(--couleur-texte-principal);
+    font-size: var(--taille-police-texte);
+    margin-left: 40px;
+}
+a{
+    text-decoration: none;
+    color: #ffffff;
+}
+
+/* footer */
+
+#qrcode{
+    width: 60px;
+}

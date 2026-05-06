@@ -155,6 +155,35 @@ body header nav .navbar-brand {
     }
 }
 
+@media (max-width: 648px) {
+    .responsive-image {
+        padding-top: 45px;
+    }
+    .content{
+          text-align: center;
+    }
+    .media{
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+
+    }
+    .card-d{
+        padding-top: 30px;
+    }
+    .contact-title{
+        text-align: center;
+    }
+    .contact-content{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .contact-content-form{
+        padding-top: 40px;
+    }
+
+ }
 .image__img {
     width: 550px;
     position: absolute

@@ -7,6 +7,7 @@
     max-width: 1200px;
     width: 100%;
     margin: auto;
+  
 
 
 }
@@ -21,7 +22,7 @@
 body {
     background-color: #1c1b1b;
     color: var(--couleur-texte-principal);
-
+       
 }
 .menu{
     background-color: #252323;
@@ -182,6 +183,27 @@ body header nav .navbar-brand {
     .contact-content-form{
         padding-top: 40px;
     }
+    .map{
+        width: 100px;
+    }
+    .info-mo{
+        padding: 0;
+    }
+    .profile-img{
+        width: 80px;
+        height: 80px;
+    }
+    .footer{
+        text-align: center;
+        
+    }
+        .footer-social{
+            text-align: center;
+        }
+        .footer-description{
+            margin: auto;
+            
+        }
 
  }
 .image__img {

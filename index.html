@@ -139,65 +139,68 @@
             </div>
 
             <section class="contact-section container pt-5 pb-5" id="contact">
-                <h2 class="contact-title" data-aos="fade-up" data-aos-duration="2000">CONTACT ME</h2>
+               
+                <div class="wrapper">
+                         <h2 class="contact-title" data-aos="fade-up" data-aos-duration="2000">CONTACT ME</h2>
+                    <div class="row">
 
-                <div class="row">
+                        <!-- LEFT SIDE -->
+                        <div class="col-md-6 mb contact-content" data-aos="fade-right" data-aos-duration="2000">
 
-                    <!-- LEFT SIDE -->
-                    <div class="col-md-6 mb contact-content" data-aos="fade-right" data-aos-duration="2000">
-
-                        <div class="d-flex align-items-center mb-4">
-                            <img src="./font/image/KANTO.png" class="profile-img me-3" alt="Profile Image ">
-                            <div class="info p-2">
-                                <p class="mb-1 info"><i class="fas fa-phone text-success m-2"></i> +261 34 09 421 69
-                                </p>
-                                <p class="mb-1 info"><i class="fas fa-envelope text-success m-2"></i>
-                                    niainakanto691@gmail.com</p>
-                                <p class="info"><i class="fas fa-globe text-success m-2"></i> www.portfolio.com</p>
+                            <div class="d-flex align-items-center mb-4">
+                                <img src="./font/image/KANTO.png" class="profile-img me-3" alt="Profile Image ">
+                                <div class="info  info-mo p-2">
+                                    <p class="mb-1 info"><i class="fas fa-phone text-success m-2"></i> +261 34 09 421 69
+                                    </p>
+                                    <p class="mb-1 info"><i class="fas fa-envelope text-success m-2"></i>
+                                        niainakanto691@gmail.com</p>
+                                    <p class="info"><i class="fas fa-globe text-success m-2"></i> www.portfolio.com</p>
+                                </div>
                             </div>
+
+                            <!-- Social -->
+                            <div class="mb-4">
+                                <a href="https://www.facebook.com/kantokanto.rkt" target="_blank" class="fb">
+                                    <i class="fab fa-facebook me-2"></i>
+                                </a>
+
+                                <i class="fab fa-twitter me-2"></i>
+                                <i class="fab fa-linkedin me-2"></i>
+                                <i class="fab fa-github"></i>
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+
+                            <!-- Map -->
+                            <div class="map">
+                                <img src="./font/image/Capture d'écran 2026-05-02 122532.png" alt="map">
+                            </div>
+
                         </div>
 
-                        <!-- Social -->
-                        <div class="mb-4">
-                            <a href="https://www.facebook.com/kantokanto.rkt" target="_blank" class="fb">
-                                <i class="fab fa-facebook me-2"></i>
-                            </a>
+                        <!-- RIGHT SIDE -->
+                        <div class="col-md-6 contact-content-form" data-aos="fade-left" data-aos-duration="2000">
 
-                            <i class="fab fa-twitter me-2"></i>
-                            <i class="fab fa-linkedin me-2"></i>
-                            <i class="fab fa-github"></i>
-                            <i class="fab fa-whatsapp"></i>
-                        </div>
+                            <form action="send.php" method="POST">
+                                <div class="mb-3">
+                                    <input type="text" class="form-control" placeholder="Name" name="name">
+                                </div>
 
-                        <!-- Map -->
-                        <div class="map">
-                            <img src="./font/image/Capture d'écran 2026-05-02 122532.png" alt="map">
+                                <div class="mb-3">
+                                    <input type="email" class="form-control" placeholder="E-mail" name="email">
+                                </div>
+
+                                <div class="mb-3">
+                                    <textarea class="form-control" rows="5" placeholder="Message"
+                                        name="message"></textarea>
+                                </div>
+
+                                <button
+                                    class="btn btn-custom w-20 text-center text-light text-bold btn-contact">SEND</button>
+                            </form>
+
                         </div>
 
                     </div>
-
-                    <!-- RIGHT SIDE -->
-                    <div class="col-md-6 contact-content-form" data-aos="fade-left" data-aos-duration="2000">
-
-                        <form action="send.php" method="POST">
-                            <div class="mb-3">
-                                <input type="text" class="form-control" placeholder="Name" name="name">
-                            </div>
-
-                            <div class="mb-3">
-                                <input type="email" class="form-control" placeholder="E-mail" name="email">
-                            </div>
-
-                            <div class="mb-3">
-                                <textarea class="form-control" rows="5" placeholder="Message" name="message"></textarea>
-                            </div>
-
-                            <button
-                                class="btn btn-custom w-20 text-center text-light text-bold btn-contact">SEND</button>
-                        </form>
-
-                    </div>
-
                 </div>
             </section>
         </div>
@@ -205,7 +208,7 @@
     <footer class="footer">
         <div class="wrapper py-5 ">
             <div class="row gy-4 align-items-center">
-                <div class="col-md-4">
+                <div class="col-md-3">
                     <a href="#" class="footer-logo fw-bold fs-4"><span>K</span>tech</a>
                     <p class="footer-description mt-3">Développeur web PHP / Laravel, je crée des interfaces modernes et
                         des expériences digitales intuitives.</p>
@@ -225,7 +228,7 @@
                     <p><i class="fas fa-envelope me-2 text-success"></i>niainakanto691@gmail.com</p>
                     <p><i class="fas fa-globe me-2 text-success"></i>www.portfolio.com</p>
                 </div>
-                <div class="col-md-2 text-md-end">
+                <div class="col-md-3 ">
                     <h5>Réseaux</h5>
                     <div class="footer-social mt-3">
                         <a href="https://www.facebook.com/kantokanto.rkt" target="_blank" class="social-icon">
